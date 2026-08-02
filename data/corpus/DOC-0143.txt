@@ -1,0 +1,15 @@
+DISCHARGE SUMMARY
+Facility: Riverside Internal Medicine
+Admission/visit date: 2024-12-16
+Patient: Jordan Ricci (ID: PT-1143), 62-year-old female
+Discharging physician: Dr. A. Osei
+
+Reason for visit: persistent cough, chest discomfort.
+
+Final diagnosis: Acute Bronchitis.
+
+Hospital/clinic course: Patient was evaluated and treated for Acute Bronchitis. Condition improved with treatment and patient was discharged in stable condition.
+
+Discharge medications: Azithromycin 500mg day 1 then 250mg days 2-5.
+
+Follow-up instructions: Follow up with primary care physician within 1-2 weeks. Return immediately if symptoms recur or worsen.

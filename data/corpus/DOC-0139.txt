@@ -1,0 +1,11 @@
+LABORATORY SUMMARY REPORT
+Clinic: Northgate Family Clinic
+Date collected: 2023-04-14
+Patient: Reese Holt (ID: PT-1139), 57-year-old female
+Ordering physician: Dr. N. Bianchi
+
+Relevant clinical context: evaluation for Iron Deficiency Anemia.
+
+Result: Hemoglobin: 9.8 g/dL.
+
+Interpretation: Result is consistent with a diagnosis of Iron Deficiency Anemia. Recommend clinical correlation and follow-up testing as indicated.

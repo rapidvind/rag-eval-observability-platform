@@ -1,0 +1,11 @@
+PATIENT VISIT NOTE
+Clinic: Harborview Primary Care
+Date: 2023-02-05
+Patient: Hayden Lindqvist (ID: PT-1105), 29-year-old male
+Attending physician: Dr. S. Kowalczyk
+
+Chief complaint: epigastric discomfort, regurgitation.
+
+Assessment: Patient presents with symptoms consistent with Gastroesophageal Reflux Disease. Physical exam findings are consistent with prior history. No acute distress noted at time of visit.
+
+Plan: Diagnosis of Gastroesophageal Reflux Disease confirmed/continued. Prescribed Famotidine 20mg twice daily. Patient advised to follow up in 4-6 weeks and to seek urgent care if symptoms worsen.

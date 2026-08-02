@@ -1,0 +1,11 @@
+LABORATORY SUMMARY REPORT
+Clinic: Riverside Internal Medicine
+Date collected: 2024-12-14
+Patient: Elliot Berg (ID: PT-1199), 63-year-old male
+Ordering physician: Dr. T. Lindgren
+
+Relevant clinical context: evaluation for Atrial Fibrillation.
+
+Result: INR: not applicable (DOAC).
+
+Interpretation: Result is consistent with a diagnosis of Atrial Fibrillation. Recommend clinical correlation and follow-up testing as indicated.

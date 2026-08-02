@@ -1,0 +1,11 @@
+LABORATORY SUMMARY REPORT
+Clinic: Harborview Primary Care
+Date collected: 2024-06-22
+Patient: Emerson Nordin (ID: PT-1094), 52-year-old female
+Ordering physician: Dr. S. Kowalczyk
+
+Relevant clinical context: evaluation for Hypertension.
+
+Result: Blood pressure: 152/94 mmHg.
+
+Interpretation: Result is consistent with a diagnosis of Hypertension. Recommend clinical correlation and follow-up testing as indicated.

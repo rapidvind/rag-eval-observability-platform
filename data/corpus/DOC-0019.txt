@@ -1,0 +1,11 @@
+LABORATORY SUMMARY REPORT
+Clinic: Harborview Primary Care
+Date collected: 2023-04-07
+Patient: Morgan Berg (ID: PT-1019), 70-year-old male
+Ordering physician: Dr. L. Ferrante
+
+Relevant clinical context: evaluation for Asthma.
+
+Result: Spirometry: FEV1/FVC 68%, reversible with bronchodilator.
+
+Interpretation: Result is consistent with a diagnosis of Asthma. Recommend clinical correlation and follow-up testing as indicated.

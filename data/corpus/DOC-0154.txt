@@ -1,0 +1,11 @@
+LABORATORY SUMMARY REPORT
+Clinic: Northgate Family Clinic
+Date collected: 2023-06-17
+Patient: Sawyer Novak (ID: PT-1154), 57-year-old female
+Ordering physician: Dr. L. Ferrante
+
+Relevant clinical context: evaluation for Atrial Fibrillation.
+
+Result: ECG: irregularly irregular rhythm, no P waves.
+
+Interpretation: Result is consistent with a diagnosis of Atrial Fibrillation. Recommend clinical correlation and follow-up testing as indicated.

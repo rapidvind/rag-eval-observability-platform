@@ -1,0 +1,11 @@
+LABORATORY SUMMARY REPORT
+Clinic: Riverside Internal Medicine
+Date collected: 2023-05-22
+Patient: Jordan Hansen (ID: PT-1067), 31-year-old female
+Ordering physician: Dr. R. Chen
+
+Relevant clinical context: evaluation for Hypothyroidism.
+
+Result: TSH: 8.9 mIU/L.
+
+Interpretation: Result is consistent with a diagnosis of Hypothyroidism. Recommend clinical correlation and follow-up testing as indicated.

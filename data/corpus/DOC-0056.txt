@@ -1,0 +1,15 @@
+DISCHARGE SUMMARY
+Facility: St. Ambrose Outpatient Clinic
+Admission/visit date: 2024-10-26
+Patient: Hayden Svensson (ID: PT-1056), 74-year-old female
+Discharging physician: Dr. N. Bianchi
+
+Reason for visit: low energy, poor sleep.
+
+Final diagnosis: Major Depressive Disorder.
+
+Hospital/clinic course: Patient was evaluated and treated for Major Depressive Disorder. Condition improved with treatment and patient was discharged in stable condition.
+
+Discharge medications: Escitalopram 10mg daily.
+
+Follow-up instructions: Follow up with primary care physician within 1-2 weeks. Return immediately if symptoms recur or worsen.

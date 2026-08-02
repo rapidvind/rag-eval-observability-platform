@@ -1,0 +1,15 @@
+DISCHARGE SUMMARY
+Facility: Lakeview Community Health Center
+Admission/visit date: 2023-06-03
+Patient: Sawyer Andersen (ID: PT-1026), 83-year-old male
+Discharging physician: Dr. L. Ferrante
+
+Reason for visit: dizziness, headache.
+
+Final diagnosis: Hypertension.
+
+Hospital/clinic course: Patient was evaluated and treated for Hypertension. Condition improved with treatment and patient was discharged in stable condition.
+
+Discharge medications: Amlodipine 5mg daily.
+
+Follow-up instructions: Follow up with primary care physician within 1-2 weeks. Return immediately if symptoms recur or worsen.

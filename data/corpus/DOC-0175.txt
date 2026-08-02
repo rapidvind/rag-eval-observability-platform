@@ -1,0 +1,11 @@
+LABORATORY SUMMARY REPORT
+Clinic: Harborview Primary Care
+Date collected: 2024-04-08
+Patient: Sawyer Petrov (ID: PT-1175), 64-year-old male
+Ordering physician: Dr. S. Kowalczyk
+
+Relevant clinical context: evaluation for Migraine.
+
+Result: Neurological exam: non-focal.
+
+Interpretation: Result is consistent with a diagnosis of Migraine. Recommend clinical correlation and follow-up testing as indicated.

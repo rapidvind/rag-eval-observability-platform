@@ -1,0 +1,11 @@
+LABORATORY SUMMARY REPORT
+Clinic: Northgate Family Clinic
+Date collected: 2023-01-08
+Patient: Alex Karlsson (ID: PT-1013), 65-year-old male
+Ordering physician: Dr. R. Chen
+
+Relevant clinical context: evaluation for Migraine.
+
+Result: Neurological exam: non-focal.
+
+Interpretation: Result is consistent with a diagnosis of Migraine. Recommend clinical correlation and follow-up testing as indicated.

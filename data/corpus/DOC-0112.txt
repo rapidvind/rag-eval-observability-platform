@@ -1,0 +1,11 @@
+LABORATORY SUMMARY REPORT
+Clinic: Northgate Family Clinic
+Date collected: 2023-03-19
+Patient: Reese Petrov (ID: PT-1112), 63-year-old female
+Ordering physician: Dr. T. Lindgren
+
+Relevant clinical context: evaluation for Iron Deficiency Anemia.
+
+Result: Hemoglobin: 9.8 g/dL.
+
+Interpretation: Result is consistent with a diagnosis of Iron Deficiency Anemia. Recommend clinical correlation and follow-up testing as indicated.

@@ -1,0 +1,15 @@
+DISCHARGE SUMMARY
+Facility: Meridian Medical Group
+Admission/visit date: 2024-10-23
+Patient: Casey Lindqvist (ID: PT-1083), 79-year-old male
+Discharging physician: Dr. T. Lindgren
+
+Reason for visit: fatigue, mild ankle swelling.
+
+Final diagnosis: Chronic Kidney Disease Stage 3.
+
+Hospital/clinic course: Patient was evaluated and treated for Chronic Kidney Disease Stage 3. Condition improved with treatment and patient was discharged in stable condition.
+
+Discharge medications: Sodium bicarbonate 650mg twice daily.
+
+Follow-up instructions: Follow up with primary care physician within 1-2 weeks. Return immediately if symptoms recur or worsen.

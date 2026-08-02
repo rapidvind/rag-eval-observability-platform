@@ -1,0 +1,11 @@
+LABORATORY SUMMARY REPORT
+Clinic: Lakeview Community Health Center
+Date collected: 2024-05-13
+Patient: Finley Hansen (ID: PT-1127), 39-year-old male
+Ordering physician: Dr. T. Lindgren
+
+Relevant clinical context: evaluation for Atrial Fibrillation.
+
+Result: ECG: irregularly irregular rhythm, no P waves.
+
+Interpretation: Result is consistent with a diagnosis of Atrial Fibrillation. Recommend clinical correlation and follow-up testing as indicated.

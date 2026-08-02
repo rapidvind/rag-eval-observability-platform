@@ -1,0 +1,11 @@
+LABORATORY SUMMARY REPORT
+Clinic: Lakeview Community Health Center
+Date collected: 2023-01-11
+Patient: Morgan Patel (ID: PT-1085), 40-year-old male
+Ordering physician: Dr. E. Malmquist
+
+Relevant clinical context: evaluation for Iron Deficiency Anemia.
+
+Result: Ferritin: 8 ng/mL.
+
+Interpretation: Result is consistent with a diagnosis of Iron Deficiency Anemia. Recommend clinical correlation and follow-up testing as indicated.

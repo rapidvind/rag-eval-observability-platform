@@ -1,0 +1,15 @@
+DISCHARGE SUMMARY
+Facility: Meridian Medical Group
+Admission/visit date: 2023-02-15
+Patient: Sawyer Nordin (ID: PT-1077), 71-year-old female
+Discharging physician: Dr. R. Chen
+
+Reason for visit: joint stiffness, knee pain on exertion.
+
+Final diagnosis: Osteoarthritis.
+
+Hospital/clinic course: Patient was evaluated and treated for Osteoarthritis. Condition improved with treatment and patient was discharged in stable condition.
+
+Discharge medications: Naproxen 250mg twice daily.
+
+Follow-up instructions: Follow up with primary care physician within 1-2 weeks. Return immediately if symptoms recur or worsen.

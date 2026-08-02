@@ -1,0 +1,15 @@
+DISCHARGE SUMMARY
+Facility: Lakeview Community Health Center
+Admission/visit date: 2024-08-12
+Patient: Reese Novak (ID: PT-1176), 45-year-old male
+Discharging physician: Dr. S. Kowalczyk
+
+Reason for visit: productive cough, shortness of breath.
+
+Final diagnosis: Community-Acquired Pneumonia.
+
+Hospital/clinic course: Patient was evaluated and treated for Community-Acquired Pneumonia. Condition improved with treatment and patient was discharged in stable condition.
+
+Discharge medications: Azithromycin 500mg daily.
+
+Follow-up instructions: Follow up with primary care physician within 1-2 weeks. Return immediately if symptoms recur or worsen.

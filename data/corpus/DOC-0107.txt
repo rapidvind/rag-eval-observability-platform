@@ -1,0 +1,15 @@
+DISCHARGE SUMMARY
+Facility: Lakeview Community Health Center
+Admission/visit date: 2024-07-24
+Patient: Avery Okafor (ID: PT-1107), 62-year-old male
+Discharging physician: Dr. R. Chen
+
+Reason for visit: sneezing, itchy watery eyes.
+
+Final diagnosis: Seasonal Allergic Rhinitis.
+
+Hospital/clinic course: Patient was evaluated and treated for Seasonal Allergic Rhinitis. Condition improved with treatment and patient was discharged in stable condition.
+
+Discharge medications: Fluticasone nasal spray daily.
+
+Follow-up instructions: Follow up with primary care physician within 1-2 weeks. Return immediately if symptoms recur or worsen.

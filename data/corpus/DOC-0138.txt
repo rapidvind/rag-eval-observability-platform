@@ -1,0 +1,11 @@
+PATIENT VISIT NOTE
+Clinic: Riverside Internal Medicine
+Date: 2023-02-01
+Patient: Elliot Svensson (ID: PT-1138), 79-year-old male
+Attending physician: Dr. S. Kowalczyk
+
+Chief complaint: nasal congestion, sneezing.
+
+Assessment: Patient presents with symptoms consistent with Seasonal Allergic Rhinitis. Physical exam findings are consistent with prior history. No acute distress noted at time of visit.
+
+Plan: Diagnosis of Seasonal Allergic Rhinitis confirmed/continued. Prescribed Cetirizine 10mg daily. Patient advised to follow up in 4-6 weeks and to seek urgent care if symptoms worsen.

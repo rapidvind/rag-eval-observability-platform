@@ -1,0 +1,15 @@
+DISCHARGE SUMMARY
+Facility: Meridian Medical Group
+Admission/visit date: 2023-09-10
+Patient: Hayden Holt (ID: PT-1197), 46-year-old female
+Discharging physician: Dr. L. Ferrante
+
+Reason for visit: decreased appetite, mild ankle swelling.
+
+Final diagnosis: Chronic Kidney Disease Stage 3.
+
+Hospital/clinic course: Patient was evaluated and treated for Chronic Kidney Disease Stage 3. Condition improved with treatment and patient was discharged in stable condition.
+
+Discharge medications: Sodium bicarbonate 650mg twice daily.
+
+Follow-up instructions: Follow up with primary care physician within 1-2 weeks. Return immediately if symptoms recur or worsen.

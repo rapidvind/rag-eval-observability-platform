@@ -1,0 +1,15 @@
+DISCHARGE SUMMARY
+Facility: Harborview Primary Care
+Admission/visit date: 2024-09-06
+Patient: Taylor Kowalski (ID: PT-1014), 35-year-old female
+Discharging physician: Dr. S. Kowalczyk
+
+Reason for visit: suprapubic discomfort, urinary frequency.
+
+Final diagnosis: Urinary Tract Infection.
+
+Hospital/clinic course: Patient was evaluated and treated for Urinary Tract Infection. Condition improved with treatment and patient was discharged in stable condition.
+
+Discharge medications: Nitrofurantoin 100mg twice daily.
+
+Follow-up instructions: Follow up with primary care physician within 1-2 weeks. Return immediately if symptoms recur or worsen.

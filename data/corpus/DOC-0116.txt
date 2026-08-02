@@ -1,0 +1,15 @@
+DISCHARGE SUMMARY
+Facility: Northgate Family Clinic
+Admission/visit date: 2023-04-13
+Patient: Reese Dubois (ID: PT-1116), 81-year-old male
+Discharging physician: Dr. E. Malmquist
+
+Reason for visit: headache, dizziness.
+
+Final diagnosis: Hypertension.
+
+Hospital/clinic course: Patient was evaluated and treated for Hypertension. Condition improved with treatment and patient was discharged in stable condition.
+
+Discharge medications: Lisinopril 10mg daily.
+
+Follow-up instructions: Follow up with primary care physician within 1-2 weeks. Return immediately if symptoms recur or worsen.

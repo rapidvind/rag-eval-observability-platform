@@ -1,0 +1,11 @@
+PATIENT VISIT NOTE
+Clinic: Riverside Internal Medicine
+Date: 2024-09-15
+Patient: Reese Silva (ID: PT-1165), 21-year-old female
+Attending physician: Dr. L. Ferrante
+
+Chief complaint: nausea, photophobia.
+
+Assessment: Patient presents with symptoms consistent with Migraine. Physical exam findings are consistent with prior history. No acute distress noted at time of visit.
+
+Plan: Diagnosis of Migraine confirmed/continued. Prescribed Sumatriptan 50mg as needed. Patient advised to follow up in 4-6 weeks and to seek urgent care if symptoms worsen.

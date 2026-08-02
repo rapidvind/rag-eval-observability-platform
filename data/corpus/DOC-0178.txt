@@ -1,0 +1,11 @@
+LABORATORY SUMMARY REPORT
+Clinic: Riverside Internal Medicine
+Date collected: 2023-02-20
+Patient: Jamie Kowalski (ID: PT-1178), 53-year-old male
+Ordering physician: Dr. L. Ferrante
+
+Relevant clinical context: evaluation for Community-Acquired Pneumonia.
+
+Result: Chest X-ray: right lower lobe consolidation.
+
+Interpretation: Result is consistent with a diagnosis of Community-Acquired Pneumonia. Recommend clinical correlation and follow-up testing as indicated.

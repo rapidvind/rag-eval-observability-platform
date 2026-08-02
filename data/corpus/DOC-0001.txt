@@ -1,0 +1,11 @@
+LABORATORY SUMMARY REPORT
+Clinic: Riverside Internal Medicine
+Date collected: 2023-09-07
+Patient: Alex Lindqvist (ID: PT-1001), 46-year-old female
+Ordering physician: Dr. T. Lindgren
+
+Relevant clinical context: evaluation for Type 2 Diabetes Mellitus.
+
+Result: Fasting glucose: 156 mg/dL.
+
+Interpretation: Result is consistent with a diagnosis of Type 2 Diabetes Mellitus. Recommend clinical correlation and follow-up testing as indicated.

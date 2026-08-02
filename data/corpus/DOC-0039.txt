@@ -1,0 +1,11 @@
+PATIENT VISIT NOTE
+Clinic: Harborview Primary Care
+Date: 2024-08-22
+Patient: Blake Hansen (ID: PT-1039), 60-year-old male
+Attending physician: Dr. L. Ferrante
+
+Chief complaint: pallor, fatigue.
+
+Assessment: Patient presents with symptoms consistent with Iron Deficiency Anemia. Physical exam findings are consistent with prior history. No acute distress noted at time of visit.
+
+Plan: Diagnosis of Iron Deficiency Anemia confirmed/continued. Prescribed Ferrous sulfate 325mg daily. Patient advised to follow up in 4-6 weeks and to seek urgent care if symptoms worsen.

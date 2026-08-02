@@ -1,0 +1,11 @@
+LABORATORY SUMMARY REPORT
+Clinic: St. Ambrose Outpatient Clinic
+Date collected: 2023-04-27
+Patient: Skyler Kowalski (ID: PT-1046), 78-year-old male
+Ordering physician: Dr. T. Lindgren
+
+Relevant clinical context: evaluation for Chronic Kidney Disease Stage 3.
+
+Result: eGFR: 42 mL/min/1.73m2.
+
+Interpretation: Result is consistent with a diagnosis of Chronic Kidney Disease Stage 3. Recommend clinical correlation and follow-up testing as indicated.

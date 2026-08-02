@@ -1,0 +1,11 @@
+LABORATORY SUMMARY REPORT
+Clinic: Riverside Internal Medicine
+Date collected: 2024-01-13
+Patient: Avery Patel (ID: PT-1136), 63-year-old female
+Ordering physician: Dr. M. Haddad
+
+Relevant clinical context: evaluation for Seasonal Allergic Rhinitis.
+
+Result: Allergy panel: elevated IgE to seasonal pollens.
+
+Interpretation: Result is consistent with a diagnosis of Seasonal Allergic Rhinitis. Recommend clinical correlation and follow-up testing as indicated.

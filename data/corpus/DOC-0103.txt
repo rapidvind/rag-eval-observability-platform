@@ -1,0 +1,11 @@
+LABORATORY SUMMARY REPORT
+Clinic: Harborview Primary Care
+Date collected: 2023-08-17
+Patient: Taylor Silva (ID: PT-1103), 76-year-old male
+Ordering physician: Dr. L. Ferrante
+
+Relevant clinical context: evaluation for Gastroesophageal Reflux Disease.
+
+Result: Upper endoscopy: mild esophagitis.
+
+Interpretation: Result is consistent with a diagnosis of Gastroesophageal Reflux Disease. Recommend clinical correlation and follow-up testing as indicated.

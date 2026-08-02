@@ -1,0 +1,675 @@
+[
+  {
+    "id": "qa-001",
+    "question": "What medication is typically prescribed for Type 2 Diabetes Mellitus in Dr. T. Lindgren's patients?",
+    "expected_answer_keywords": [
+      "glipizide",
+      "metformin"
+    ],
+    "gold_doc_ids": [
+      "DOC-0001",
+      "DOC-0034",
+      "DOC-0050",
+      "DOC-0144"
+    ],
+    "notes": "physician-scoped question, diagnosis=Type 2 Diabetes Mellitus, physician=Dr. T. Lindgren, 4 gold docs"
+  },
+  {
+    "id": "qa-002",
+    "question": "What symptoms are documented for Dr. T. Lindgren's patients diagnosed with Type 2 Diabetes Mellitus?",
+    "expected_answer_keywords": [
+      "increased thirst",
+      "frequent urination",
+      "fatigue",
+      "blurred vision"
+    ],
+    "gold_doc_ids": [
+      "DOC-0001",
+      "DOC-0034",
+      "DOC-0050",
+      "DOC-0144"
+    ],
+    "notes": "physician-scoped question, diagnosis=Type 2 Diabetes Mellitus, physician=Dr. T. Lindgren, 4 gold docs"
+  },
+  {
+    "id": "qa-003",
+    "question": "Dr. T. Lindgren treated a patient for type 2 diabetes mellitus. What is the recommended treatment documented in that visit?",
+    "expected_answer_keywords": [
+      "glipizide",
+      "metformin"
+    ],
+    "gold_doc_ids": [
+      "DOC-0001",
+      "DOC-0034",
+      "DOC-0050",
+      "DOC-0144"
+    ],
+    "notes": "physician-scoped question, diagnosis=Type 2 Diabetes Mellitus, physician=Dr. T. Lindgren, 4 gold docs"
+  },
+  {
+    "id": "qa-004",
+    "question": "What medication is typically prescribed for Hypertension in Dr. M. Haddad's patients?",
+    "expected_answer_keywords": [
+      "amlodipine",
+      "lisinopril",
+      "losartan"
+    ],
+    "gold_doc_ids": [
+      "DOC-0092",
+      "DOC-0137",
+      "DOC-0147"
+    ],
+    "notes": "physician-scoped question, diagnosis=Hypertension, physician=Dr. M. Haddad, 3 gold docs"
+  },
+  {
+    "id": "qa-005",
+    "question": "What symptoms are documented for Dr. M. Haddad's patients diagnosed with Hypertension?",
+    "expected_answer_keywords": [
+      "headache",
+      "dizziness",
+      "occasional chest tightness"
+    ],
+    "gold_doc_ids": [
+      "DOC-0092",
+      "DOC-0137",
+      "DOC-0147"
+    ],
+    "notes": "physician-scoped question, diagnosis=Hypertension, physician=Dr. M. Haddad, 3 gold docs"
+  },
+  {
+    "id": "qa-006",
+    "question": "Dr. M. Haddad treated a patient for hypertension. What is the recommended treatment documented in that visit?",
+    "expected_answer_keywords": [
+      "amlodipine",
+      "lisinopril",
+      "losartan"
+    ],
+    "gold_doc_ids": [
+      "DOC-0092",
+      "DOC-0137",
+      "DOC-0147"
+    ],
+    "notes": "physician-scoped question, diagnosis=Hypertension, physician=Dr. M. Haddad, 3 gold docs"
+  },
+  {
+    "id": "qa-007",
+    "question": "What medication is typically prescribed for Acute Bronchitis in Dr. R. Chen's patients?",
+    "expected_answer_keywords": [
+      "azithromycin",
+      "dextromethorphan"
+    ],
+    "gold_doc_ids": [
+      "DOC-0020",
+      "DOC-0123",
+      "DOC-0184",
+      "DOC-0216"
+    ],
+    "notes": "physician-scoped question, diagnosis=Acute Bronchitis, physician=Dr. R. Chen, 4 gold docs"
+  },
+  {
+    "id": "qa-008",
+    "question": "What symptoms are documented for Dr. R. Chen's patients diagnosed with Acute Bronchitis?",
+    "expected_answer_keywords": [
+      "persistent cough",
+      "mild fever",
+      "chest discomfort",
+      "fatigue"
+    ],
+    "gold_doc_ids": [
+      "DOC-0020",
+      "DOC-0123",
+      "DOC-0184",
+      "DOC-0216"
+    ],
+    "notes": "physician-scoped question, diagnosis=Acute Bronchitis, physician=Dr. R. Chen, 4 gold docs"
+  },
+  {
+    "id": "qa-009",
+    "question": "Dr. R. Chen treated a patient for acute bronchitis. What is the recommended treatment documented in that visit?",
+    "expected_answer_keywords": [
+      "azithromycin",
+      "dextromethorphan"
+    ],
+    "gold_doc_ids": [
+      "DOC-0020",
+      "DOC-0123",
+      "DOC-0184",
+      "DOC-0216"
+    ],
+    "notes": "physician-scoped question, diagnosis=Acute Bronchitis, physician=Dr. R. Chen, 4 gold docs"
+  },
+  {
+    "id": "qa-010",
+    "question": "What medication is typically prescribed for Community-Acquired Pneumonia in Dr. E. Malmquist's patients?",
+    "expected_answer_keywords": [
+      "amoxicillin-clavulanate",
+      "azithromycin"
+    ],
+    "gold_doc_ids": [
+      "DOC-0038",
+      "DOC-0183",
+      "DOC-0196",
+      "DOC-0198"
+    ],
+    "notes": "physician-scoped question, diagnosis=Community-Acquired Pneumonia, physician=Dr. E. Malmquist, 4 gold docs"
+  },
+  {
+    "id": "qa-011",
+    "question": "What symptoms are documented for Dr. E. Malmquist's patients diagnosed with Community-Acquired Pneumonia?",
+    "expected_answer_keywords": [
+      "productive cough",
+      "fever",
+      "shortness of breath",
+      "pleuritic chest pain"
+    ],
+    "gold_doc_ids": [
+      "DOC-0038",
+      "DOC-0183",
+      "DOC-0196",
+      "DOC-0198"
+    ],
+    "notes": "physician-scoped question, diagnosis=Community-Acquired Pneumonia, physician=Dr. E. Malmquist, 4 gold docs"
+  },
+  {
+    "id": "qa-012",
+    "question": "Dr. E. Malmquist treated a patient for community-acquired pneumonia. What is the recommended treatment documented in that visit?",
+    "expected_answer_keywords": [
+      "amoxicillin-clavulanate",
+      "azithromycin"
+    ],
+    "gold_doc_ids": [
+      "DOC-0038",
+      "DOC-0183",
+      "DOC-0196",
+      "DOC-0198"
+    ],
+    "notes": "physician-scoped question, diagnosis=Community-Acquired Pneumonia, physician=Dr. E. Malmquist, 4 gold docs"
+  },
+  {
+    "id": "qa-013",
+    "question": "What medication is typically prescribed for Osteoarthritis in Dr. L. Ferrante's patients?",
+    "expected_answer_keywords": [
+      "acetaminophen",
+      "naproxen"
+    ],
+    "gold_doc_ids": [
+      "DOC-0040",
+      "DOC-0076",
+      "DOC-0093"
+    ],
+    "notes": "physician-scoped question, diagnosis=Osteoarthritis, physician=Dr. L. Ferrante, 3 gold docs"
+  },
+  {
+    "id": "qa-014",
+    "question": "What symptoms are documented for Dr. L. Ferrante's patients diagnosed with Osteoarthritis?",
+    "expected_answer_keywords": [
+      "joint stiffness",
+      "knee pain on exertion",
+      "reduced range of motion"
+    ],
+    "gold_doc_ids": [
+      "DOC-0040",
+      "DOC-0076",
+      "DOC-0093"
+    ],
+    "notes": "physician-scoped question, diagnosis=Osteoarthritis, physician=Dr. L. Ferrante, 3 gold docs"
+  },
+  {
+    "id": "qa-015",
+    "question": "Dr. L. Ferrante treated a patient for osteoarthritis. What is the recommended treatment documented in that visit?",
+    "expected_answer_keywords": [
+      "acetaminophen",
+      "naproxen"
+    ],
+    "gold_doc_ids": [
+      "DOC-0040",
+      "DOC-0076",
+      "DOC-0093"
+    ],
+    "notes": "physician-scoped question, diagnosis=Osteoarthritis, physician=Dr. L. Ferrante, 3 gold docs"
+  },
+  {
+    "id": "qa-016",
+    "question": "What medication is typically prescribed for Major Depressive Disorder in Dr. E. Malmquist's patients?",
+    "expected_answer_keywords": [
+      "escitalopram",
+      "sertraline"
+    ],
+    "gold_doc_ids": [
+      "DOC-0016",
+      "DOC-0032",
+      "DOC-0125"
+    ],
+    "notes": "physician-scoped question, diagnosis=Major Depressive Disorder, physician=Dr. E. Malmquist, 3 gold docs"
+  },
+  {
+    "id": "qa-017",
+    "question": "What symptoms are documented for Dr. E. Malmquist's patients diagnosed with Major Depressive Disorder?",
+    "expected_answer_keywords": [
+      "low mood",
+      "anhedonia",
+      "poor sleep",
+      "low energy"
+    ],
+    "gold_doc_ids": [
+      "DOC-0016",
+      "DOC-0032",
+      "DOC-0125"
+    ],
+    "notes": "physician-scoped question, diagnosis=Major Depressive Disorder, physician=Dr. E. Malmquist, 3 gold docs"
+  },
+  {
+    "id": "qa-018",
+    "question": "Dr. E. Malmquist treated a patient for major depressive disorder. What is the recommended treatment documented in that visit?",
+    "expected_answer_keywords": [
+      "escitalopram",
+      "sertraline"
+    ],
+    "gold_doc_ids": [
+      "DOC-0016",
+      "DOC-0032",
+      "DOC-0125"
+    ],
+    "notes": "physician-scoped question, diagnosis=Major Depressive Disorder, physician=Dr. E. Malmquist, 3 gold docs"
+  },
+  {
+    "id": "qa-019",
+    "question": "What medication is typically prescribed for Chronic Kidney Disease Stage 3 in Dr. S. Kowalczyk's patients?",
+    "expected_answer_keywords": [
+      "lisinopril",
+      "sodium"
+    ],
+    "gold_doc_ids": [
+      "DOC-0008",
+      "DOC-0074",
+      "DOC-0217"
+    ],
+    "notes": "physician-scoped question, diagnosis=Chronic Kidney Disease Stage 3, physician=Dr. S. Kowalczyk, 3 gold docs"
+  },
+  {
+    "id": "qa-020",
+    "question": "What symptoms are documented for Dr. S. Kowalczyk's patients diagnosed with Chronic Kidney Disease Stage 3?",
+    "expected_answer_keywords": [
+      "fatigue",
+      "mild ankle swelling",
+      "decreased appetite"
+    ],
+    "gold_doc_ids": [
+      "DOC-0008",
+      "DOC-0074",
+      "DOC-0217"
+    ],
+    "notes": "physician-scoped question, diagnosis=Chronic Kidney Disease Stage 3, physician=Dr. S. Kowalczyk, 3 gold docs"
+  },
+  {
+    "id": "qa-021",
+    "question": "Dr. S. Kowalczyk treated a patient for chronic kidney disease stage 3. What is the recommended treatment documented in that visit?",
+    "expected_answer_keywords": [
+      "lisinopril",
+      "sodium"
+    ],
+    "gold_doc_ids": [
+      "DOC-0008",
+      "DOC-0074",
+      "DOC-0217"
+    ],
+    "notes": "physician-scoped question, diagnosis=Chronic Kidney Disease Stage 3, physician=Dr. S. Kowalczyk, 3 gold docs"
+  },
+  {
+    "id": "qa-022",
+    "question": "What medication is typically prescribed for Migraine in Dr. S. Kowalczyk's patients?",
+    "expected_answer_keywords": [
+      "propranolol",
+      "sumatriptan"
+    ],
+    "gold_doc_ids": [
+      "DOC-0088",
+      "DOC-0175",
+      "DOC-0185"
+    ],
+    "notes": "physician-scoped question, diagnosis=Migraine, physician=Dr. S. Kowalczyk, 3 gold docs"
+  },
+  {
+    "id": "qa-023",
+    "question": "What symptoms are documented for Dr. S. Kowalczyk's patients diagnosed with Migraine?",
+    "expected_answer_keywords": [
+      "throbbing unilateral headache",
+      "photophobia",
+      "nausea"
+    ],
+    "gold_doc_ids": [
+      "DOC-0088",
+      "DOC-0175",
+      "DOC-0185"
+    ],
+    "notes": "physician-scoped question, diagnosis=Migraine, physician=Dr. S. Kowalczyk, 3 gold docs"
+  },
+  {
+    "id": "qa-024",
+    "question": "Dr. S. Kowalczyk treated a patient for migraine. What is the recommended treatment documented in that visit?",
+    "expected_answer_keywords": [
+      "propranolol",
+      "sumatriptan"
+    ],
+    "gold_doc_ids": [
+      "DOC-0088",
+      "DOC-0175",
+      "DOC-0185"
+    ],
+    "notes": "physician-scoped question, diagnosis=Migraine, physician=Dr. S. Kowalczyk, 3 gold docs"
+  },
+  {
+    "id": "qa-025",
+    "question": "What medication is typically prescribed for Atrial Fibrillation in Dr. A. Osei's patients?",
+    "expected_answer_keywords": [
+      "apixaban",
+      "metoprolol"
+    ],
+    "gold_doc_ids": [
+      "DOC-0012",
+      "DOC-0078",
+      "DOC-0126",
+      "DOC-0151"
+    ],
+    "notes": "physician-scoped question, diagnosis=Atrial Fibrillation, physician=Dr. A. Osei, 4 gold docs"
+  },
+  {
+    "id": "qa-026",
+    "question": "What symptoms are documented for Dr. A. Osei's patients diagnosed with Atrial Fibrillation?",
+    "expected_answer_keywords": [
+      "palpitations",
+      "irregular heartbeat",
+      "mild dyspnea on exertion"
+    ],
+    "gold_doc_ids": [
+      "DOC-0012",
+      "DOC-0078",
+      "DOC-0126",
+      "DOC-0151"
+    ],
+    "notes": "physician-scoped question, diagnosis=Atrial Fibrillation, physician=Dr. A. Osei, 4 gold docs"
+  },
+  {
+    "id": "qa-027",
+    "question": "Dr. A. Osei treated a patient for atrial fibrillation. What is the recommended treatment documented in that visit?",
+    "expected_answer_keywords": [
+      "apixaban",
+      "metoprolol"
+    ],
+    "gold_doc_ids": [
+      "DOC-0012",
+      "DOC-0078",
+      "DOC-0126",
+      "DOC-0151"
+    ],
+    "notes": "physician-scoped question, diagnosis=Atrial Fibrillation, physician=Dr. A. Osei, 4 gold docs"
+  },
+  {
+    "id": "qa-028",
+    "question": "What medication is typically prescribed for Hypothyroidism in Dr. E. Malmquist's patients?",
+    "expected_answer_keywords": [
+      "levothyroxine"
+    ],
+    "gold_doc_ids": [
+      "DOC-0010",
+      "DOC-0119",
+      "DOC-0141"
+    ],
+    "notes": "physician-scoped question, diagnosis=Hypothyroidism, physician=Dr. E. Malmquist, 3 gold docs"
+  },
+  {
+    "id": "qa-029",
+    "question": "What symptoms are documented for Dr. E. Malmquist's patients diagnosed with Hypothyroidism?",
+    "expected_answer_keywords": [
+      "fatigue",
+      "cold intolerance",
+      "weight gain",
+      "dry skin"
+    ],
+    "gold_doc_ids": [
+      "DOC-0010",
+      "DOC-0119",
+      "DOC-0141"
+    ],
+    "notes": "physician-scoped question, diagnosis=Hypothyroidism, physician=Dr. E. Malmquist, 3 gold docs"
+  },
+  {
+    "id": "qa-030",
+    "question": "Dr. E. Malmquist treated a patient for hypothyroidism. What is the recommended treatment documented in that visit?",
+    "expected_answer_keywords": [
+      "levothyroxine"
+    ],
+    "gold_doc_ids": [
+      "DOC-0010",
+      "DOC-0119",
+      "DOC-0141"
+    ],
+    "notes": "physician-scoped question, diagnosis=Hypothyroidism, physician=Dr. E. Malmquist, 3 gold docs"
+  },
+  {
+    "id": "qa-031",
+    "question": "What medication is typically prescribed for Asthma in Dr. R. Chen's patients?",
+    "expected_answer_keywords": [
+      "albuterol",
+      "fluticasone/salmeterol"
+    ],
+    "gold_doc_ids": [
+      "DOC-0000",
+      "DOC-0073",
+      "DOC-0115"
+    ],
+    "notes": "physician-scoped question, diagnosis=Asthma, physician=Dr. R. Chen, 3 gold docs"
+  },
+  {
+    "id": "qa-032",
+    "question": "What symptoms are documented for Dr. R. Chen's patients diagnosed with Asthma?",
+    "expected_answer_keywords": [
+      "wheezing",
+      "shortness of breath",
+      "chest tightness",
+      "nighttime cough"
+    ],
+    "gold_doc_ids": [
+      "DOC-0000",
+      "DOC-0073",
+      "DOC-0115"
+    ],
+    "notes": "physician-scoped question, diagnosis=Asthma, physician=Dr. R. Chen, 3 gold docs"
+  },
+  {
+    "id": "qa-033",
+    "question": "Dr. R. Chen treated a patient for asthma. What is the recommended treatment documented in that visit?",
+    "expected_answer_keywords": [
+      "albuterol",
+      "fluticasone/salmeterol"
+    ],
+    "gold_doc_ids": [
+      "DOC-0000",
+      "DOC-0073",
+      "DOC-0115"
+    ],
+    "notes": "physician-scoped question, diagnosis=Asthma, physician=Dr. R. Chen, 3 gold docs"
+  },
+  {
+    "id": "qa-034",
+    "question": "What medication is typically prescribed for Gastroesophageal Reflux Disease in Dr. R. Chen's patients?",
+    "expected_answer_keywords": [
+      "famotidine",
+      "omeprazole"
+    ],
+    "gold_doc_ids": [
+      "DOC-0023",
+      "DOC-0054",
+      "DOC-0121",
+      "DOC-0171"
+    ],
+    "notes": "physician-scoped question, diagnosis=Gastroesophageal Reflux Disease, physician=Dr. R. Chen, 4 gold docs"
+  },
+  {
+    "id": "qa-035",
+    "question": "What symptoms are documented for Dr. R. Chen's patients diagnosed with Gastroesophageal Reflux Disease?",
+    "expected_answer_keywords": [
+      "heartburn",
+      "regurgitation",
+      "epigastric discomfort"
+    ],
+    "gold_doc_ids": [
+      "DOC-0023",
+      "DOC-0054",
+      "DOC-0121",
+      "DOC-0171"
+    ],
+    "notes": "physician-scoped question, diagnosis=Gastroesophageal Reflux Disease, physician=Dr. R. Chen, 4 gold docs"
+  },
+  {
+    "id": "qa-036",
+    "question": "Dr. R. Chen treated a patient for gastroesophageal reflux disease. What is the recommended treatment documented in that visit?",
+    "expected_answer_keywords": [
+      "famotidine",
+      "omeprazole"
+    ],
+    "gold_doc_ids": [
+      "DOC-0023",
+      "DOC-0054",
+      "DOC-0121",
+      "DOC-0171"
+    ],
+    "notes": "physician-scoped question, diagnosis=Gastroesophageal Reflux Disease, physician=Dr. R. Chen, 4 gold docs"
+  },
+  {
+    "id": "qa-037",
+    "question": "What medication is typically prescribed for Iron Deficiency Anemia in Dr. M. Haddad's patients?",
+    "expected_answer_keywords": [
+      "ferrous"
+    ],
+    "gold_doc_ids": [
+      "DOC-0018",
+      "DOC-0145",
+      "DOC-0150",
+      "DOC-0155"
+    ],
+    "notes": "physician-scoped question, diagnosis=Iron Deficiency Anemia, physician=Dr. M. Haddad, 4 gold docs"
+  },
+  {
+    "id": "qa-038",
+    "question": "What symptoms are documented for Dr. M. Haddad's patients diagnosed with Iron Deficiency Anemia?",
+    "expected_answer_keywords": [
+      "fatigue",
+      "pallor",
+      "shortness of breath on exertion"
+    ],
+    "gold_doc_ids": [
+      "DOC-0018",
+      "DOC-0145",
+      "DOC-0150",
+      "DOC-0155"
+    ],
+    "notes": "physician-scoped question, diagnosis=Iron Deficiency Anemia, physician=Dr. M. Haddad, 4 gold docs"
+  },
+  {
+    "id": "qa-039",
+    "question": "Dr. M. Haddad treated a patient for iron deficiency anemia. What is the recommended treatment documented in that visit?",
+    "expected_answer_keywords": [
+      "ferrous"
+    ],
+    "gold_doc_ids": [
+      "DOC-0018",
+      "DOC-0145",
+      "DOC-0150",
+      "DOC-0155"
+    ],
+    "notes": "physician-scoped question, diagnosis=Iron Deficiency Anemia, physician=Dr. M. Haddad, 4 gold docs"
+  },
+  {
+    "id": "qa-040",
+    "question": "What medication is typically prescribed for Urinary Tract Infection in Dr. M. Haddad's patients?",
+    "expected_answer_keywords": [
+      "nitrofurantoin",
+      "trimethoprim-sulfamethoxazole"
+    ],
+    "gold_doc_ids": [
+      "DOC-0005",
+      "DOC-0007",
+      "DOC-0095",
+      "DOC-0209"
+    ],
+    "notes": "physician-scoped question, diagnosis=Urinary Tract Infection, physician=Dr. M. Haddad, 4 gold docs"
+  },
+  {
+    "id": "qa-041",
+    "question": "What symptoms are documented for Dr. M. Haddad's patients diagnosed with Urinary Tract Infection?",
+    "expected_answer_keywords": [
+      "dysuria",
+      "urinary frequency",
+      "suprapubic discomfort"
+    ],
+    "gold_doc_ids": [
+      "DOC-0005",
+      "DOC-0007",
+      "DOC-0095",
+      "DOC-0209"
+    ],
+    "notes": "physician-scoped question, diagnosis=Urinary Tract Infection, physician=Dr. M. Haddad, 4 gold docs"
+  },
+  {
+    "id": "qa-042",
+    "question": "Dr. M. Haddad treated a patient for urinary tract infection. What is the recommended treatment documented in that visit?",
+    "expected_answer_keywords": [
+      "nitrofurantoin",
+      "trimethoprim-sulfamethoxazole"
+    ],
+    "gold_doc_ids": [
+      "DOC-0005",
+      "DOC-0007",
+      "DOC-0095",
+      "DOC-0209"
+    ],
+    "notes": "physician-scoped question, diagnosis=Urinary Tract Infection, physician=Dr. M. Haddad, 4 gold docs"
+  },
+  {
+    "id": "qa-043",
+    "question": "What medication is typically prescribed for Seasonal Allergic Rhinitis in Dr. S. Kowalczyk's patients?",
+    "expected_answer_keywords": [
+      "cetirizine",
+      "fluticasone"
+    ],
+    "gold_doc_ids": [
+      "DOC-0070",
+      "DOC-0138",
+      "DOC-0152",
+      "DOC-0181"
+    ],
+    "notes": "physician-scoped question, diagnosis=Seasonal Allergic Rhinitis, physician=Dr. S. Kowalczyk, 4 gold docs"
+  },
+  {
+    "id": "qa-044",
+    "question": "What symptoms are documented for Dr. S. Kowalczyk's patients diagnosed with Seasonal Allergic Rhinitis?",
+    "expected_answer_keywords": [
+      "nasal congestion",
+      "sneezing",
+      "itchy watery eyes"
+    ],
+    "gold_doc_ids": [
+      "DOC-0070",
+      "DOC-0138",
+      "DOC-0152",
+      "DOC-0181"
+    ],
+    "notes": "physician-scoped question, diagnosis=Seasonal Allergic Rhinitis, physician=Dr. S. Kowalczyk, 4 gold docs"
+  },
+  {
+    "id": "qa-045",
+    "question": "Dr. S. Kowalczyk treated a patient for seasonal allergic rhinitis. What is the recommended treatment documented in that visit?",
+    "expected_answer_keywords": [
+      "cetirizine",
+      "fluticasone"
+    ],
+    "gold_doc_ids": [
+      "DOC-0070",
+      "DOC-0138",
+      "DOC-0152",
+      "DOC-0181"
+    ],
+    "notes": "physician-scoped question, diagnosis=Seasonal Allergic Rhinitis, physician=Dr. S. Kowalczyk, 4 gold docs"
+  }
+]

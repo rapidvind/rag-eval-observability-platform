@@ -1,0 +1,11 @@
+PATIENT VISIT NOTE
+Clinic: St. Ambrose Outpatient Clinic
+Date: 2024-03-15
+Patient: Elliot Patel (ID: PT-1123), 76-year-old male
+Attending physician: Dr. R. Chen
+
+Chief complaint: fatigue, chest discomfort.
+
+Assessment: Patient presents with symptoms consistent with Acute Bronchitis. Physical exam findings are consistent with prior history. No acute distress noted at time of visit.
+
+Plan: Diagnosis of Acute Bronchitis confirmed/continued. Prescribed Azithromycin 500mg day 1 then 250mg days 2-5. Patient advised to follow up in 4-6 weeks and to seek urgent care if symptoms worsen.

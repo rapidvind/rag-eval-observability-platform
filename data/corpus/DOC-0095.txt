@@ -1,0 +1,15 @@
+DISCHARGE SUMMARY
+Facility: Harborview Primary Care
+Admission/visit date: 2023-10-18
+Patient: Rowan Karlsson (ID: PT-1095), 48-year-old male
+Discharging physician: Dr. M. Haddad
+
+Reason for visit: dysuria, suprapubic discomfort.
+
+Final diagnosis: Urinary Tract Infection.
+
+Hospital/clinic course: Patient was evaluated and treated for Urinary Tract Infection. Condition improved with treatment and patient was discharged in stable condition.
+
+Discharge medications: Trimethoprim-sulfamethoxazole DS twice daily.
+
+Follow-up instructions: Follow up with primary care physician within 1-2 weeks. Return immediately if symptoms recur or worsen.

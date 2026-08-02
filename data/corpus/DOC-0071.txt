@@ -1,0 +1,15 @@
+DISCHARGE SUMMARY
+Facility: St. Ambrose Outpatient Clinic
+Admission/visit date: 2024-02-20
+Patient: Reese Suzuki (ID: PT-1071), 53-year-old male
+Discharging physician: Dr. E. Malmquist
+
+Reason for visit: nausea, photophobia.
+
+Final diagnosis: Migraine.
+
+Hospital/clinic course: Patient was evaluated and treated for Migraine. Condition improved with treatment and patient was discharged in stable condition.
+
+Discharge medications: Propranolol 40mg daily (prophylaxis).
+
+Follow-up instructions: Follow up with primary care physician within 1-2 weeks. Return immediately if symptoms recur or worsen.

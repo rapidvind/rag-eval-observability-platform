@@ -1,0 +1,11 @@
+PATIENT VISIT NOTE
+Clinic: Lakeview Community Health Center
+Date: 2024-01-17
+Patient: Blake Andersen (ID: PT-1036), 51-year-old female
+Attending physician: Dr. L. Ferrante
+
+Chief complaint: mild ankle swelling, fatigue.
+
+Assessment: Patient presents with symptoms consistent with Chronic Kidney Disease Stage 3. Physical exam findings are consistent with prior history. No acute distress noted at time of visit.
+
+Plan: Diagnosis of Chronic Kidney Disease Stage 3 confirmed/continued. Prescribed Sodium bicarbonate 650mg twice daily. Patient advised to follow up in 4-6 weeks and to seek urgent care if symptoms worsen.

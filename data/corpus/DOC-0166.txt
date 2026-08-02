@@ -1,0 +1,11 @@
+LABORATORY SUMMARY REPORT
+Clinic: Lakeview Community Health Center
+Date collected: 2023-02-14
+Patient: Reese Silva (ID: PT-1166), 79-year-old male
+Ordering physician: Dr. A. Osei
+
+Relevant clinical context: evaluation for Type 2 Diabetes Mellitus.
+
+Result: HbA1c: 8.4%.
+
+Interpretation: Result is consistent with a diagnosis of Type 2 Diabetes Mellitus. Recommend clinical correlation and follow-up testing as indicated.

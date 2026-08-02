@@ -1,0 +1,11 @@
+PATIENT VISIT NOTE
+Clinic: St. Ambrose Outpatient Clinic
+Date: 2024-12-28
+Patient: Jamie Petrov (ID: PT-1162), 37-year-old male
+Attending physician: Dr. M. Haddad
+
+Chief complaint: throbbing unilateral headache, photophobia.
+
+Assessment: Patient presents with symptoms consistent with Migraine. Physical exam findings are consistent with prior history. No acute distress noted at time of visit.
+
+Plan: Diagnosis of Migraine confirmed/continued. Prescribed Sumatriptan 50mg as needed. Patient advised to follow up in 4-6 weeks and to seek urgent care if symptoms worsen.

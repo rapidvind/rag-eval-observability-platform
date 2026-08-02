@@ -1,0 +1,15 @@
+DISCHARGE SUMMARY
+Facility: Northgate Family Clinic
+Admission/visit date: 2023-01-05
+Patient: Jordan Lindqvist (ID: PT-1149), 70-year-old male
+Discharging physician: Dr. N. Bianchi
+
+Reason for visit: joint stiffness, reduced range of motion.
+
+Final diagnosis: Osteoarthritis.
+
+Hospital/clinic course: Patient was evaluated and treated for Osteoarthritis. Condition improved with treatment and patient was discharged in stable condition.
+
+Discharge medications: Acetaminophen 650mg as needed.
+
+Follow-up instructions: Follow up with primary care physician within 1-2 weeks. Return immediately if symptoms recur or worsen.

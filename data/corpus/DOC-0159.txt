@@ -1,0 +1,11 @@
+PATIENT VISIT NOTE
+Clinic: Riverside Internal Medicine
+Date: 2023-10-19
+Patient: Reese Hansen (ID: PT-1159), 87-year-old female
+Attending physician: Dr. A. Osei
+
+Chief complaint: chest tightness, nighttime cough.
+
+Assessment: Patient presents with symptoms consistent with Asthma. Physical exam findings are consistent with prior history. No acute distress noted at time of visit.
+
+Plan: Diagnosis of Asthma confirmed/continued. Prescribed Albuterol inhaler as needed. Patient advised to follow up in 4-6 weeks and to seek urgent care if symptoms worsen.

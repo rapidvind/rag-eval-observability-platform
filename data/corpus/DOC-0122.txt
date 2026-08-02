@@ -1,0 +1,15 @@
+DISCHARGE SUMMARY
+Facility: Riverside Internal Medicine
+Admission/visit date: 2023-03-09
+Patient: Rowan Ricci (ID: PT-1122), 37-year-old female
+Discharging physician: Dr. L. Ferrante
+
+Reason for visit: itchy watery eyes, nasal congestion.
+
+Final diagnosis: Seasonal Allergic Rhinitis.
+
+Hospital/clinic course: Patient was evaluated and treated for Seasonal Allergic Rhinitis. Condition improved with treatment and patient was discharged in stable condition.
+
+Discharge medications: Cetirizine 10mg daily.
+
+Follow-up instructions: Follow up with primary care physician within 1-2 weeks. Return immediately if symptoms recur or worsen.

@@ -1,0 +1,15 @@
+DISCHARGE SUMMARY
+Facility: Lakeview Community Health Center
+Admission/visit date: 2024-08-23
+Patient: Sawyer Lindqvist (ID: PT-1068), 39-year-old female
+Discharging physician: Dr. N. Bianchi
+
+Reason for visit: persistent cough, fatigue.
+
+Final diagnosis: Acute Bronchitis.
+
+Hospital/clinic course: Patient was evaluated and treated for Acute Bronchitis. Condition improved with treatment and patient was discharged in stable condition.
+
+Discharge medications: Azithromycin 500mg day 1 then 250mg days 2-5.
+
+Follow-up instructions: Follow up with primary care physician within 1-2 weeks. Return immediately if symptoms recur or worsen.

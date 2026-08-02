@@ -1,0 +1,15 @@
+DISCHARGE SUMMARY
+Facility: Meridian Medical Group
+Admission/visit date: 2024-07-21
+Patient: Jordan Holt (ID: PT-1041), 79-year-old female
+Discharging physician: Dr. L. Ferrante
+
+Reason for visit: blurred vision, frequent urination.
+
+Final diagnosis: Type 2 Diabetes Mellitus.
+
+Hospital/clinic course: Patient was evaluated and treated for Type 2 Diabetes Mellitus. Condition improved with treatment and patient was discharged in stable condition.
+
+Discharge medications: Metformin 1000mg twice daily.
+
+Follow-up instructions: Follow up with primary care physician within 1-2 weeks. Return immediately if symptoms recur or worsen.

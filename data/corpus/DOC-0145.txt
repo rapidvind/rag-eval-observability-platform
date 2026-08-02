@@ -1,0 +1,11 @@
+LABORATORY SUMMARY REPORT
+Clinic: St. Ambrose Outpatient Clinic
+Date collected: 2024-05-04
+Patient: Jamie Novak (ID: PT-1145), 64-year-old female
+Ordering physician: Dr. M. Haddad
+
+Relevant clinical context: evaluation for Iron Deficiency Anemia.
+
+Result: Ferritin: 8 ng/mL.
+
+Interpretation: Result is consistent with a diagnosis of Iron Deficiency Anemia. Recommend clinical correlation and follow-up testing as indicated.

@@ -1,0 +1,11 @@
+PATIENT VISIT NOTE
+Clinic: Meridian Medical Group
+Date: 2024-07-09
+Patient: Riley Kowalski (ID: PT-1006), 50-year-old female
+Attending physician: Dr. L. Ferrante
+
+Chief complaint: weight gain, fatigue.
+
+Assessment: Patient presents with symptoms consistent with Hypothyroidism. Physical exam findings are consistent with prior history. No acute distress noted at time of visit.
+
+Plan: Diagnosis of Hypothyroidism confirmed/continued. Prescribed Levothyroxine 75mcg daily. Patient advised to follow up in 4-6 weeks and to seek urgent care if symptoms worsen.

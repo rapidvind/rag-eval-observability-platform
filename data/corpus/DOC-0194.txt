@@ -1,0 +1,15 @@
+DISCHARGE SUMMARY
+Facility: Lakeview Community Health Center
+Admission/visit date: 2023-01-25
+Patient: Riley Kowalski (ID: PT-1194), 69-year-old female
+Discharging physician: Dr. E. Malmquist
+
+Reason for visit: dizziness, occasional chest tightness.
+
+Final diagnosis: Hypertension.
+
+Hospital/clinic course: Patient was evaluated and treated for Hypertension. Condition improved with treatment and patient was discharged in stable condition.
+
+Discharge medications: Losartan 50mg daily.
+
+Follow-up instructions: Follow up with primary care physician within 1-2 weeks. Return immediately if symptoms recur or worsen.

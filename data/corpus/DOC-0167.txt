@@ -1,0 +1,15 @@
+DISCHARGE SUMMARY
+Facility: Lakeview Community Health Center
+Admission/visit date: 2023-10-18
+Patient: Emerson Ricci (ID: PT-1167), 24-year-old male
+Discharging physician: Dr. L. Ferrante
+
+Reason for visit: poor sleep, low mood.
+
+Final diagnosis: Major Depressive Disorder.
+
+Hospital/clinic course: Patient was evaluated and treated for Major Depressive Disorder. Condition improved with treatment and patient was discharged in stable condition.
+
+Discharge medications: Escitalopram 10mg daily.
+
+Follow-up instructions: Follow up with primary care physician within 1-2 weeks. Return immediately if symptoms recur or worsen.

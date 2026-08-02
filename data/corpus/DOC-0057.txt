@@ -1,0 +1,11 @@
+PATIENT VISIT NOTE
+Clinic: Lakeview Community Health Center
+Date: 2023-08-19
+Patient: Avery Lindqvist (ID: PT-1057), 54-year-old male
+Attending physician: Dr. T. Lindgren
+
+Chief complaint: low mood, anhedonia.
+
+Assessment: Patient presents with symptoms consistent with Major Depressive Disorder. Physical exam findings are consistent with prior history. No acute distress noted at time of visit.
+
+Plan: Diagnosis of Major Depressive Disorder confirmed/continued. Prescribed Escitalopram 10mg daily. Patient advised to follow up in 4-6 weeks and to seek urgent care if symptoms worsen.

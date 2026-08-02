@@ -1,0 +1,11 @@
+PATIENT VISIT NOTE
+Clinic: St. Ambrose Outpatient Clinic
+Date: 2023-09-18
+Patient: Dakota Johansson (ID: PT-1141), 29-year-old male
+Attending physician: Dr. E. Malmquist
+
+Chief complaint: dry skin, fatigue.
+
+Assessment: Patient presents with symptoms consistent with Hypothyroidism. Physical exam findings are consistent with prior history. No acute distress noted at time of visit.
+
+Plan: Diagnosis of Hypothyroidism confirmed/continued. Prescribed Levothyroxine 100mcg daily. Patient advised to follow up in 4-6 weeks and to seek urgent care if symptoms worsen.

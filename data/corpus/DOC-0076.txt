@@ -1,0 +1,11 @@
+LABORATORY SUMMARY REPORT
+Clinic: Meridian Medical Group
+Date collected: 2024-02-01
+Patient: Sawyer Svensson (ID: PT-1076), 55-year-old male
+Ordering physician: Dr. L. Ferrante
+
+Relevant clinical context: evaluation for Osteoarthritis.
+
+Result: Knee X-ray: joint space narrowing, osteophytes.
+
+Interpretation: Result is consistent with a diagnosis of Osteoarthritis. Recommend clinical correlation and follow-up testing as indicated.

@@ -1,0 +1,15 @@
+DISCHARGE SUMMARY
+Facility: Northgate Family Clinic
+Admission/visit date: 2023-07-11
+Patient: Finley Holt (ID: PT-1179), 48-year-old female
+Discharging physician: Dr. N. Bianchi
+
+Reason for visit: shortness of breath, wheezing.
+
+Final diagnosis: Asthma.
+
+Hospital/clinic course: Patient was evaluated and treated for Asthma. Condition improved with treatment and patient was discharged in stable condition.
+
+Discharge medications: Albuterol inhaler as needed.
+
+Follow-up instructions: Follow up with primary care physician within 1-2 weeks. Return immediately if symptoms recur or worsen.

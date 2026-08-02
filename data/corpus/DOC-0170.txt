@@ -1,0 +1,15 @@
+DISCHARGE SUMMARY
+Facility: Harborview Primary Care
+Admission/visit date: 2024-03-13
+Patient: Charlie Muller (ID: PT-1170), 36-year-old male
+Discharging physician: Dr. S. Kowalczyk
+
+Reason for visit: chest discomfort, fatigue.
+
+Final diagnosis: Acute Bronchitis.
+
+Hospital/clinic course: Patient was evaluated and treated for Acute Bronchitis. Condition improved with treatment and patient was discharged in stable condition.
+
+Discharge medications: Azithromycin 500mg day 1 then 250mg days 2-5.
+
+Follow-up instructions: Follow up with primary care physician within 1-2 weeks. Return immediately if symptoms recur or worsen.

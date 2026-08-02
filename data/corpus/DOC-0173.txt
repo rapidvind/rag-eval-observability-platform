@@ -1,0 +1,15 @@
+DISCHARGE SUMMARY
+Facility: St. Ambrose Outpatient Clinic
+Admission/visit date: 2024-06-14
+Patient: Blake Karlsson (ID: PT-1173), 43-year-old female
+Discharging physician: Dr. A. Osei
+
+Reason for visit: frequent urination, blurred vision.
+
+Final diagnosis: Type 2 Diabetes Mellitus.
+
+Hospital/clinic course: Patient was evaluated and treated for Type 2 Diabetes Mellitus. Condition improved with treatment and patient was discharged in stable condition.
+
+Discharge medications: Glipizide 5mg daily.
+
+Follow-up instructions: Follow up with primary care physician within 1-2 weeks. Return immediately if symptoms recur or worsen.

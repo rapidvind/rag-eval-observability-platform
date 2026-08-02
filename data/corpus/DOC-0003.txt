@@ -1,0 +1,11 @@
+PATIENT VISIT NOTE
+Clinic: Northgate Family Clinic
+Date: 2024-09-04
+Patient: Rowan Ricci (ID: PT-1003), 52-year-old female
+Attending physician: Dr. T. Lindgren
+
+Chief complaint: occasional chest tightness, dizziness.
+
+Assessment: Patient presents with symptoms consistent with Hypertension. Physical exam findings are consistent with prior history. No acute distress noted at time of visit.
+
+Plan: Diagnosis of Hypertension confirmed/continued. Prescribed Losartan 50mg daily. Patient advised to follow up in 4-6 weeks and to seek urgent care if symptoms worsen.

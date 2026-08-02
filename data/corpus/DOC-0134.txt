@@ -1,0 +1,15 @@
+DISCHARGE SUMMARY
+Facility: Lakeview Community Health Center
+Admission/visit date: 2023-04-26
+Patient: Emerson Muller (ID: PT-1134), 86-year-old male
+Discharging physician: Dr. A. Osei
+
+Reason for visit: fatigue, pallor.
+
+Final diagnosis: Iron Deficiency Anemia.
+
+Hospital/clinic course: Patient was evaluated and treated for Iron Deficiency Anemia. Condition improved with treatment and patient was discharged in stable condition.
+
+Discharge medications: Ferrous sulfate 325mg daily.
+
+Follow-up instructions: Follow up with primary care physician within 1-2 weeks. Return immediately if symptoms recur or worsen.

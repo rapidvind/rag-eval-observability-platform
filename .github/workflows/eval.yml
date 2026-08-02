@@ -1,0 +1,49 @@
+name: RAG Eval CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  eval:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: "pip"
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Generate synthetic corpus (fresh checkout, no persisted data)
+        run: python data/generate_corpus.py
+
+      - name: Run ingestion against checked-in synthetic corpus
+        run: python ingest.py --rebuild
+
+      - name: Run eval suite (fails build if metrics regress below threshold)
+        # LLM generation/judging runs against a local Ollama server
+        # (config.OLLAMA_BASE_URL / OLLAMA_MODEL) -- there is no hosted API
+        # or secret to configure. GitHub-hosted runners have no local Ollama
+        # install reachable at that URL, so CI always runs in
+        # retrieval-only mode: precision@k/recall@k are enforced,
+        # hallucination scoring is cleanly skipped (N/A) rather than
+        # failing the build. To also gate on hallucination score in CI,
+        # a self-hosted runner with Ollama installed and running would be
+        # required.
+        run: pytest eval/test_eval.py -v
+
+      - name: Upload eval results artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: eval-results
+          path: eval/results.json

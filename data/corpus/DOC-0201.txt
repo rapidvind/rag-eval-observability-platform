@@ -1,0 +1,11 @@
+PATIENT VISIT NOTE
+Clinic: St. Ambrose Outpatient Clinic
+Date: 2024-04-11
+Patient: Finley Svensson (ID: PT-1201), 68-year-old female
+Attending physician: Dr. R. Chen
+
+Chief complaint: irregular heartbeat, palpitations.
+
+Assessment: Patient presents with symptoms consistent with Atrial Fibrillation. Physical exam findings are consistent with prior history. No acute distress noted at time of visit.
+
+Plan: Diagnosis of Atrial Fibrillation confirmed/continued. Prescribed Apixaban 5mg twice daily. Patient advised to follow up in 4-6 weeks and to seek urgent care if symptoms worsen.

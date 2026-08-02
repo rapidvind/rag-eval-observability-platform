@@ -1,0 +1,15 @@
+DISCHARGE SUMMARY
+Facility: Riverside Internal Medicine
+Admission/visit date: 2024-08-03
+Patient: Reese Silva (ID: PT-1161), 50-year-old male
+Discharging physician: Dr. E. Malmquist
+
+Reason for visit: nighttime cough, shortness of breath.
+
+Final diagnosis: Asthma.
+
+Hospital/clinic course: Patient was evaluated and treated for Asthma. Condition improved with treatment and patient was discharged in stable condition.
+
+Discharge medications: Fluticasone/salmeterol inhaler twice daily.
+
+Follow-up instructions: Follow up with primary care physician within 1-2 weeks. Return immediately if symptoms recur or worsen.

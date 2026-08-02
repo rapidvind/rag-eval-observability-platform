@@ -1,0 +1,15 @@
+DISCHARGE SUMMARY
+Facility: Harborview Primary Care
+Admission/visit date: 2023-03-06
+Patient: Dakota Svensson (ID: PT-1086), 50-year-old male
+Discharging physician: Dr. R. Chen
+
+Reason for visit: low energy, poor sleep.
+
+Final diagnosis: Major Depressive Disorder.
+
+Hospital/clinic course: Patient was evaluated and treated for Major Depressive Disorder. Condition improved with treatment and patient was discharged in stable condition.
+
+Discharge medications: Sertraline 50mg daily.
+
+Follow-up instructions: Follow up with primary care physician within 1-2 weeks. Return immediately if symptoms recur or worsen.

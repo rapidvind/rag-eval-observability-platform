@@ -1,0 +1,11 @@
+LABORATORY SUMMARY REPORT
+Clinic: Lakeview Community Health Center
+Date collected: 2024-12-15
+Patient: Finley Ricci (ID: PT-1061), 73-year-old male
+Ordering physician: Dr. S. Kowalczyk
+
+Relevant clinical context: evaluation for Atrial Fibrillation.
+
+Result: INR: not applicable (DOAC).
+
+Interpretation: Result is consistent with a diagnosis of Atrial Fibrillation. Recommend clinical correlation and follow-up testing as indicated.

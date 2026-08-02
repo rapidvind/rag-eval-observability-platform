@@ -1,0 +1,11 @@
+LABORATORY SUMMARY REPORT
+Clinic: Harborview Primary Care
+Date collected: 2023-09-14
+Patient: Finley Patel (ID: PT-1190), 26-year-old male
+Ordering physician: Dr. N. Bianchi
+
+Relevant clinical context: evaluation for Hypertension.
+
+Result: Blood pressure: 148/92 mmHg.
+
+Interpretation: Result is consistent with a diagnosis of Hypertension. Recommend clinical correlation and follow-up testing as indicated.

@@ -1,0 +1,11 @@
+PATIENT VISIT NOTE
+Clinic: Lakeview Community Health Center
+Date: 2023-07-22
+Patient: Morgan Dubois (ID: PT-1024), 50-year-old female
+Attending physician: Dr. M. Haddad
+
+Chief complaint: fatigue, mild ankle swelling.
+
+Assessment: Patient presents with symptoms consistent with Chronic Kidney Disease Stage 3. Physical exam findings are consistent with prior history. No acute distress noted at time of visit.
+
+Plan: Diagnosis of Chronic Kidney Disease Stage 3 confirmed/continued. Prescribed Lisinopril 20mg daily. Patient advised to follow up in 4-6 weeks and to seek urgent care if symptoms worsen.

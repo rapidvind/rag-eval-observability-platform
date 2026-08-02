@@ -1,0 +1,11 @@
+PATIENT VISIT NOTE
+Clinic: Meridian Medical Group
+Date: 2024-06-22
+Patient: Quinn Okafor (ID: PT-1048), 81-year-old female
+Attending physician: Dr. T. Lindgren
+
+Chief complaint: fever, pleuritic chest pain.
+
+Assessment: Patient presents with symptoms consistent with Community-Acquired Pneumonia. Physical exam findings are consistent with prior history. No acute distress noted at time of visit.
+
+Plan: Diagnosis of Community-Acquired Pneumonia confirmed/continued. Prescribed Amoxicillin-clavulanate 875mg twice daily. Patient advised to follow up in 4-6 weeks and to seek urgent care if symptoms worsen.

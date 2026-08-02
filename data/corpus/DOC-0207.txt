@@ -1,0 +1,11 @@
+PATIENT VISIT NOTE
+Clinic: Riverside Internal Medicine
+Date: 2024-03-24
+Patient: Skyler Fischer (ID: PT-1207), 81-year-old male
+Attending physician: Dr. M. Haddad
+
+Chief complaint: palpitations, irregular heartbeat.
+
+Assessment: Patient presents with symptoms consistent with Atrial Fibrillation. Physical exam findings are consistent with prior history. No acute distress noted at time of visit.
+
+Plan: Diagnosis of Atrial Fibrillation confirmed/continued. Prescribed Apixaban 5mg twice daily. Patient advised to follow up in 4-6 weeks and to seek urgent care if symptoms worsen.

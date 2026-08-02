@@ -1,0 +1,11 @@
+LABORATORY SUMMARY REPORT
+Clinic: St. Ambrose Outpatient Clinic
+Date collected: 2023-10-24
+Patient: Quinn Suzuki (ID: PT-1202), 24-year-old female
+Ordering physician: Dr. L. Ferrante
+
+Relevant clinical context: evaluation for Type 2 Diabetes Mellitus.
+
+Result: HbA1c: 7.8%.
+
+Interpretation: Result is consistent with a diagnosis of Type 2 Diabetes Mellitus. Recommend clinical correlation and follow-up testing as indicated.

@@ -1,0 +1,15 @@
+DISCHARGE SUMMARY
+Facility: Lakeview Community Health Center
+Admission/visit date: 2024-02-11
+Patient: Elliot Novak (ID: PT-1074), 70-year-old female
+Discharging physician: Dr. S. Kowalczyk
+
+Reason for visit: fatigue, mild ankle swelling.
+
+Final diagnosis: Chronic Kidney Disease Stage 3.
+
+Hospital/clinic course: Patient was evaluated and treated for Chronic Kidney Disease Stage 3. Condition improved with treatment and patient was discharged in stable condition.
+
+Discharge medications: Lisinopril 20mg daily.
+
+Follow-up instructions: Follow up with primary care physician within 1-2 weeks. Return immediately if symptoms recur or worsen.

@@ -1,0 +1,11 @@
+PATIENT VISIT NOTE
+Clinic: Lakeview Community Health Center
+Date: 2024-11-04
+Patient: Sawyer Novak (ID: PT-1027), 86-year-old female
+Attending physician: Dr. A. Osei
+
+Chief complaint: dysuria, suprapubic discomfort.
+
+Assessment: Patient presents with symptoms consistent with Urinary Tract Infection. Physical exam findings are consistent with prior history. No acute distress noted at time of visit.
+
+Plan: Diagnosis of Urinary Tract Infection confirmed/continued. Prescribed Nitrofurantoin 100mg twice daily. Patient advised to follow up in 4-6 weeks and to seek urgent care if symptoms worsen.

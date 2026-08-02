@@ -1,0 +1,15 @@
+DISCHARGE SUMMARY
+Facility: Northgate Family Clinic
+Admission/visit date: 2023-11-19
+Patient: Rowan Kowalski (ID: PT-1218), 67-year-old male
+Discharging physician: Dr. T. Lindgren
+
+Reason for visit: shortness of breath, productive cough.
+
+Final diagnosis: Community-Acquired Pneumonia.
+
+Hospital/clinic course: Patient was evaluated and treated for Community-Acquired Pneumonia. Condition improved with treatment and patient was discharged in stable condition.
+
+Discharge medications: Amoxicillin-clavulanate 875mg twice daily.
+
+Follow-up instructions: Follow up with primary care physician within 1-2 weeks. Return immediately if symptoms recur or worsen.

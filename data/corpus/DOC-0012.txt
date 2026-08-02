@@ -1,0 +1,11 @@
+PATIENT VISIT NOTE
+Clinic: Harborview Primary Care
+Date: 2023-06-25
+Patient: Morgan Novak (ID: PT-1012), 83-year-old female
+Attending physician: Dr. A. Osei
+
+Chief complaint: mild dyspnea on exertion, palpitations.
+
+Assessment: Patient presents with symptoms consistent with Atrial Fibrillation. Physical exam findings are consistent with prior history. No acute distress noted at time of visit.
+
+Plan: Diagnosis of Atrial Fibrillation confirmed/continued. Prescribed Metoprolol succinate 50mg daily. Patient advised to follow up in 4-6 weeks and to seek urgent care if symptoms worsen.

@@ -1,0 +1,11 @@
+LABORATORY SUMMARY REPORT
+Clinic: St. Ambrose Outpatient Clinic
+Date collected: 2024-01-21
+Patient: Avery Lindqvist (ID: PT-1217), 62-year-old male
+Ordering physician: Dr. S. Kowalczyk
+
+Relevant clinical context: evaluation for Chronic Kidney Disease Stage 3.
+
+Result: Creatinine: 1.7 mg/dL.
+
+Interpretation: Result is consistent with a diagnosis of Chronic Kidney Disease Stage 3. Recommend clinical correlation and follow-up testing as indicated.

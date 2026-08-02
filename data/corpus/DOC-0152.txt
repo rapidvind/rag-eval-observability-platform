@@ -1,0 +1,15 @@
+DISCHARGE SUMMARY
+Facility: Meridian Medical Group
+Admission/visit date: 2024-04-20
+Patient: Sawyer Karlsson (ID: PT-1152), 52-year-old male
+Discharging physician: Dr. S. Kowalczyk
+
+Reason for visit: sneezing, nasal congestion.
+
+Final diagnosis: Seasonal Allergic Rhinitis.
+
+Hospital/clinic course: Patient was evaluated and treated for Seasonal Allergic Rhinitis. Condition improved with treatment and patient was discharged in stable condition.
+
+Discharge medications: Cetirizine 10mg daily.
+
+Follow-up instructions: Follow up with primary care physician within 1-2 weeks. Return immediately if symptoms recur or worsen.

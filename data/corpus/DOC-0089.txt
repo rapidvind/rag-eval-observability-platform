@@ -1,0 +1,15 @@
+DISCHARGE SUMMARY
+Facility: Northgate Family Clinic
+Admission/visit date: 2024-10-10
+Patient: Elliot Karlsson (ID: PT-1089), 49-year-old male
+Discharging physician: Dr. S. Kowalczyk
+
+Reason for visit: suprapubic discomfort, urinary frequency.
+
+Final diagnosis: Urinary Tract Infection.
+
+Hospital/clinic course: Patient was evaluated and treated for Urinary Tract Infection. Condition improved with treatment and patient was discharged in stable condition.
+
+Discharge medications: Trimethoprim-sulfamethoxazole DS twice daily.
+
+Follow-up instructions: Follow up with primary care physician within 1-2 weeks. Return immediately if symptoms recur or worsen.

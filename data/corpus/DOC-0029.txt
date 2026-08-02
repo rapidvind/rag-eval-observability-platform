@@ -1,0 +1,15 @@
+DISCHARGE SUMMARY
+Facility: Meridian Medical Group
+Admission/visit date: 2023-01-11
+Patient: Jordan Lindqvist (ID: PT-1029), 73-year-old male
+Discharging physician: Dr. A. Osei
+
+Reason for visit: knee pain on exertion, joint stiffness.
+
+Final diagnosis: Osteoarthritis.
+
+Hospital/clinic course: Patient was evaluated and treated for Osteoarthritis. Condition improved with treatment and patient was discharged in stable condition.
+
+Discharge medications: Naproxen 250mg twice daily.
+
+Follow-up instructions: Follow up with primary care physician within 1-2 weeks. Return immediately if symptoms recur or worsen.

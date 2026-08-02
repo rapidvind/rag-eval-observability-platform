@@ -1,0 +1,11 @@
+PATIENT VISIT NOTE
+Clinic: St. Ambrose Outpatient Clinic
+Date: 2024-12-16
+Patient: Emerson Holt (ID: PT-1081), 71-year-old female
+Attending physician: Dr. T. Lindgren
+
+Chief complaint: cold intolerance, dry skin.
+
+Assessment: Patient presents with symptoms consistent with Hypothyroidism. Physical exam findings are consistent with prior history. No acute distress noted at time of visit.
+
+Plan: Diagnosis of Hypothyroidism confirmed/continued. Prescribed Levothyroxine 75mcg daily. Patient advised to follow up in 4-6 weeks and to seek urgent care if symptoms worsen.

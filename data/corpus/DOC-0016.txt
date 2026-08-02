@@ -1,0 +1,11 @@
+LABORATORY SUMMARY REPORT
+Clinic: Riverside Internal Medicine
+Date collected: 2023-02-23
+Patient: Alex Dubois (ID: PT-1016), 48-year-old female
+Ordering physician: Dr. E. Malmquist
+
+Relevant clinical context: evaluation for Major Depressive Disorder.
+
+Result: PHQ-9 score: 16 (moderately severe).
+
+Interpretation: Result is consistent with a diagnosis of Major Depressive Disorder. Recommend clinical correlation and follow-up testing as indicated.

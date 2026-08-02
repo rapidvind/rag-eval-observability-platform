@@ -1,0 +1,15 @@
+DISCHARGE SUMMARY
+Facility: St. Ambrose Outpatient Clinic
+Admission/visit date: 2023-12-05
+Patient: Elliot Hansen (ID: PT-1140), 87-year-old female
+Discharging physician: Dr. S. Kowalczyk
+
+Reason for visit: dysuria, urinary frequency.
+
+Final diagnosis: Urinary Tract Infection.
+
+Hospital/clinic course: Patient was evaluated and treated for Urinary Tract Infection. Condition improved with treatment and patient was discharged in stable condition.
+
+Discharge medications: Nitrofurantoin 100mg twice daily.
+
+Follow-up instructions: Follow up with primary care physician within 1-2 weeks. Return immediately if symptoms recur or worsen.

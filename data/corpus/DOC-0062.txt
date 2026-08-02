@@ -1,0 +1,15 @@
+DISCHARGE SUMMARY
+Facility: Lakeview Community Health Center
+Admission/visit date: 2023-04-07
+Patient: Morgan Andersen (ID: PT-1062), 59-year-old female
+Discharging physician: Dr. N. Bianchi
+
+Reason for visit: shortness of breath, productive cough.
+
+Final diagnosis: Community-Acquired Pneumonia.
+
+Hospital/clinic course: Patient was evaluated and treated for Community-Acquired Pneumonia. Condition improved with treatment and patient was discharged in stable condition.
+
+Discharge medications: Amoxicillin-clavulanate 875mg twice daily.
+
+Follow-up instructions: Follow up with primary care physician within 1-2 weeks. Return immediately if symptoms recur or worsen.

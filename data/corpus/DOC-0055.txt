@@ -1,0 +1,11 @@
+LABORATORY SUMMARY REPORT
+Clinic: Northgate Family Clinic
+Date collected: 2023-07-27
+Patient: Rowan Lindqvist (ID: PT-1055), 83-year-old male
+Ordering physician: Dr. N. Bianchi
+
+Relevant clinical context: evaluation for Asthma.
+
+Result: Spirometry: FEV1/FVC 68%, reversible with bronchodilator.
+
+Interpretation: Result is consistent with a diagnosis of Asthma. Recommend clinical correlation and follow-up testing as indicated.

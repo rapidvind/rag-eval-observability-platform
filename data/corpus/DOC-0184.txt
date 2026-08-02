@@ -1,0 +1,11 @@
+LABORATORY SUMMARY REPORT
+Clinic: Riverside Internal Medicine
+Date collected: 2023-07-22
+Patient: Charlie Suzuki (ID: PT-1184), 73-year-old male
+Ordering physician: Dr. R. Chen
+
+Relevant clinical context: evaluation for Acute Bronchitis.
+
+Result: SpO2: 97%.
+
+Interpretation: Result is consistent with a diagnosis of Acute Bronchitis. Recommend clinical correlation and follow-up testing as indicated.

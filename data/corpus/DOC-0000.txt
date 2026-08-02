@@ -1,0 +1,11 @@
+PATIENT VISIT NOTE
+Clinic: Meridian Medical Group
+Date: 2023-03-24
+Patient: Morgan Nordin (ID: PT-1000), 54-year-old female
+Attending physician: Dr. R. Chen
+
+Chief complaint: wheezing, chest tightness.
+
+Assessment: Patient presents with symptoms consistent with Asthma. Physical exam findings are consistent with prior history. No acute distress noted at time of visit.
+
+Plan: Diagnosis of Asthma confirmed/continued. Prescribed Fluticasone/salmeterol inhaler twice daily. Patient advised to follow up in 4-6 weeks and to seek urgent care if symptoms worsen.

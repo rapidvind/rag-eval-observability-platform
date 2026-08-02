@@ -1,0 +1,11 @@
+LABORATORY SUMMARY REPORT
+Clinic: Riverside Internal Medicine
+Date collected: 2024-08-28
+Patient: Rowan Dubois (ID: PT-1088), 57-year-old male
+Ordering physician: Dr. S. Kowalczyk
+
+Relevant clinical context: evaluation for Migraine.
+
+Result: Neurological exam: non-focal.
+
+Interpretation: Result is consistent with a diagnosis of Migraine. Recommend clinical correlation and follow-up testing as indicated.

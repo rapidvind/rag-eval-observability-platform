@@ -1,0 +1,15 @@
+DISCHARGE SUMMARY
+Facility: Lakeview Community Health Center
+Admission/visit date: 2024-10-08
+Patient: Emerson Lindqvist (ID: PT-1212), 66-year-old male
+Discharging physician: Dr. L. Ferrante
+
+Reason for visit: shortness of breath on exertion, fatigue.
+
+Final diagnosis: Iron Deficiency Anemia.
+
+Hospital/clinic course: Patient was evaluated and treated for Iron Deficiency Anemia. Condition improved with treatment and patient was discharged in stable condition.
+
+Discharge medications: Ferrous sulfate 325mg daily.
+
+Follow-up instructions: Follow up with primary care physician within 1-2 weeks. Return immediately if symptoms recur or worsen.

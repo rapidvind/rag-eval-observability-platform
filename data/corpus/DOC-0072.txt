@@ -1,0 +1,11 @@
+PATIENT VISIT NOTE
+Clinic: Lakeview Community Health Center
+Date: 2023-03-16
+Patient: Taylor Holt (ID: PT-1072), 21-year-old male
+Attending physician: Dr. N. Bianchi
+
+Chief complaint: frequent urination, fatigue.
+
+Assessment: Patient presents with symptoms consistent with Type 2 Diabetes Mellitus. Physical exam findings are consistent with prior history. No acute distress noted at time of visit.
+
+Plan: Diagnosis of Type 2 Diabetes Mellitus confirmed/continued. Prescribed Metformin 1000mg twice daily. Patient advised to follow up in 4-6 weeks and to seek urgent care if symptoms worsen.

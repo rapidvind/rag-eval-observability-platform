@@ -1,0 +1,15 @@
+DISCHARGE SUMMARY
+Facility: St. Ambrose Outpatient Clinic
+Admission/visit date: 2023-08-28
+Patient: Finley Novak (ID: PT-1104), 77-year-old female
+Discharging physician: Dr. T. Lindgren
+
+Reason for visit: epigastric discomfort, heartburn.
+
+Final diagnosis: Gastroesophageal Reflux Disease.
+
+Hospital/clinic course: Patient was evaluated and treated for Gastroesophageal Reflux Disease. Condition improved with treatment and patient was discharged in stable condition.
+
+Discharge medications: Famotidine 20mg twice daily.
+
+Follow-up instructions: Follow up with primary care physician within 1-2 weeks. Return immediately if symptoms recur or worsen.

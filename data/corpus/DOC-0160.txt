@@ -1,0 +1,11 @@
+LABORATORY SUMMARY REPORT
+Clinic: St. Ambrose Outpatient Clinic
+Date collected: 2023-10-14
+Patient: Alex Lindqvist (ID: PT-1160), 24-year-old male
+Ordering physician: Dr. E. Malmquist
+
+Relevant clinical context: evaluation for Urinary Tract Infection.
+
+Result: Urinalysis: positive leukocyte esterase and nitrites.
+
+Interpretation: Result is consistent with a diagnosis of Urinary Tract Infection. Recommend clinical correlation and follow-up testing as indicated.

@@ -1,0 +1,15 @@
+DISCHARGE SUMMARY
+Facility: Harborview Primary Care
+Admission/visit date: 2023-11-11
+Patient: Casey Lindqvist (ID: PT-1131), 56-year-old female
+Discharging physician: Dr. A. Osei
+
+Reason for visit: fatigue, persistent cough.
+
+Final diagnosis: Acute Bronchitis.
+
+Hospital/clinic course: Patient was evaluated and treated for Acute Bronchitis. Condition improved with treatment and patient was discharged in stable condition.
+
+Discharge medications: Dextromethorphan as needed.
+
+Follow-up instructions: Follow up with primary care physician within 1-2 weeks. Return immediately if symptoms recur or worsen.

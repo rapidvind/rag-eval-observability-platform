@@ -1,0 +1,11 @@
+LABORATORY SUMMARY REPORT
+Clinic: Harborview Primary Care
+Date collected: 2024-11-04
+Patient: Hayden Ricci (ID: PT-1097), 72-year-old female
+Ordering physician: Dr. N. Bianchi
+
+Relevant clinical context: evaluation for Chronic Kidney Disease Stage 3.
+
+Result: Creatinine: 1.7 mg/dL.
+
+Interpretation: Result is consistent with a diagnosis of Chronic Kidney Disease Stage 3. Recommend clinical correlation and follow-up testing as indicated.

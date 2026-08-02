@@ -1,0 +1,11 @@
+LABORATORY SUMMARY REPORT
+Clinic: Meridian Medical Group
+Date collected: 2024-04-22
+Patient: Jordan Novak (ID: PT-1031), 65-year-old female
+Ordering physician: Dr. L. Ferrante
+
+Relevant clinical context: evaluation for Acute Bronchitis.
+
+Result: SpO2: 97%.
+
+Interpretation: Result is consistent with a diagnosis of Acute Bronchitis. Recommend clinical correlation and follow-up testing as indicated.

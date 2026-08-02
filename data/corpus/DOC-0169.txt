@@ -1,0 +1,11 @@
+LABORATORY SUMMARY REPORT
+Clinic: St. Ambrose Outpatient Clinic
+Date collected: 2023-01-05
+Patient: Charlie Muller (ID: PT-1169), 70-year-old female
+Ordering physician: Dr. M. Haddad
+
+Relevant clinical context: evaluation for Community-Acquired Pneumonia.
+
+Result: WBC count: 13.2 x10^9/L.
+
+Interpretation: Result is consistent with a diagnosis of Community-Acquired Pneumonia. Recommend clinical correlation and follow-up testing as indicated.

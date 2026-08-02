@@ -1,0 +1,11 @@
+PATIENT VISIT NOTE
+Clinic: Harborview Primary Care
+Date: 2023-07-19
+Patient: Rowan Lindqvist (ID: PT-1120), 74-year-old female
+Attending physician: Dr. T. Lindgren
+
+Chief complaint: dysuria, urinary frequency.
+
+Assessment: Patient presents with symptoms consistent with Urinary Tract Infection. Physical exam findings are consistent with prior history. No acute distress noted at time of visit.
+
+Plan: Diagnosis of Urinary Tract Infection confirmed/continued. Prescribed Trimethoprim-sulfamethoxazole DS twice daily. Patient advised to follow up in 4-6 weeks and to seek urgent care if symptoms worsen.

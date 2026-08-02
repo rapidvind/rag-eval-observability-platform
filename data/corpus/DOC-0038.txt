@@ -1,0 +1,15 @@
+DISCHARGE SUMMARY
+Facility: Lakeview Community Health Center
+Admission/visit date: 2024-09-27
+Patient: Dakota Suzuki (ID: PT-1038), 41-year-old male
+Discharging physician: Dr. E. Malmquist
+
+Reason for visit: shortness of breath, productive cough.
+
+Final diagnosis: Community-Acquired Pneumonia.
+
+Hospital/clinic course: Patient was evaluated and treated for Community-Acquired Pneumonia. Condition improved with treatment and patient was discharged in stable condition.
+
+Discharge medications: Azithromycin 500mg daily.
+
+Follow-up instructions: Follow up with primary care physician within 1-2 weeks. Return immediately if symptoms recur or worsen.

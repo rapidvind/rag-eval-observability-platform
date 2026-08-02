@@ -1,0 +1,15 @@
+DISCHARGE SUMMARY
+Facility: Harborview Primary Care
+Admission/visit date: 2024-11-16
+Patient: Jordan Petrov (ID: PT-1017), 28-year-old female
+Discharging physician: Dr. L. Ferrante
+
+Reason for visit: nasal congestion, sneezing.
+
+Final diagnosis: Seasonal Allergic Rhinitis.
+
+Hospital/clinic course: Patient was evaluated and treated for Seasonal Allergic Rhinitis. Condition improved with treatment and patient was discharged in stable condition.
+
+Discharge medications: Cetirizine 10mg daily.
+
+Follow-up instructions: Follow up with primary care physician within 1-2 weeks. Return immediately if symptoms recur or worsen.

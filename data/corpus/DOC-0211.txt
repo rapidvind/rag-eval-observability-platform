@@ -1,0 +1,11 @@
+LABORATORY SUMMARY REPORT
+Clinic: Lakeview Community Health Center
+Date collected: 2023-04-07
+Patient: Dakota Johansson (ID: PT-1211), 32-year-old female
+Ordering physician: Dr. S. Kowalczyk
+
+Relevant clinical context: evaluation for Urinary Tract Infection.
+
+Result: Urinalysis: positive leukocyte esterase and nitrites.
+
+Interpretation: Result is consistent with a diagnosis of Urinary Tract Infection. Recommend clinical correlation and follow-up testing as indicated.

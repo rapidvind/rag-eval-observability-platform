@@ -1,0 +1,15 @@
+DISCHARGE SUMMARY
+Facility: Meridian Medical Group
+Admission/visit date: 2023-05-15
+Patient: Quinn Holt (ID: PT-1044), 54-year-old male
+Discharging physician: Dr. R. Chen
+
+Reason for visit: photophobia, throbbing unilateral headache.
+
+Final diagnosis: Migraine.
+
+Hospital/clinic course: Patient was evaluated and treated for Migraine. Condition improved with treatment and patient was discharged in stable condition.
+
+Discharge medications: Propranolol 40mg daily (prophylaxis).
+
+Follow-up instructions: Follow up with primary care physician within 1-2 weeks. Return immediately if symptoms recur or worsen.

@@ -1,0 +1,15 @@
+DISCHARGE SUMMARY
+Facility: Riverside Internal Medicine
+Admission/visit date: 2023-01-17
+Patient: Skyler Berg (ID: PT-1023), 25-year-old male
+Discharging physician: Dr. R. Chen
+
+Reason for visit: heartburn, epigastric discomfort.
+
+Final diagnosis: Gastroesophageal Reflux Disease.
+
+Hospital/clinic course: Patient was evaluated and treated for Gastroesophageal Reflux Disease. Condition improved with treatment and patient was discharged in stable condition.
+
+Discharge medications: Omeprazole 20mg daily.
+
+Follow-up instructions: Follow up with primary care physician within 1-2 weeks. Return immediately if symptoms recur or worsen.

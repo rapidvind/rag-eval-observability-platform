@@ -1,0 +1,11 @@
+LABORATORY SUMMARY REPORT
+Clinic: Riverside Internal Medicine
+Date collected: 2023-04-19
+Patient: Jordan Petrov (ID: PT-1007), 70-year-old male
+Ordering physician: Dr. M. Haddad
+
+Relevant clinical context: evaluation for Urinary Tract Infection.
+
+Result: Urinalysis: positive leukocyte esterase and nitrites.
+
+Interpretation: Result is consistent with a diagnosis of Urinary Tract Infection. Recommend clinical correlation and follow-up testing as indicated.

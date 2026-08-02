@@ -1,0 +1,15 @@
+DISCHARGE SUMMARY
+Facility: Meridian Medical Group
+Admission/visit date: 2024-09-25
+Patient: Jamie Lindqvist (ID: PT-1059), 49-year-old male
+Discharging physician: Dr. L. Ferrante
+
+Reason for visit: irregular heartbeat, mild dyspnea on exertion.
+
+Final diagnosis: Atrial Fibrillation.
+
+Hospital/clinic course: Patient was evaluated and treated for Atrial Fibrillation. Condition improved with treatment and patient was discharged in stable condition.
+
+Discharge medications: Metoprolol succinate 50mg daily.
+
+Follow-up instructions: Follow up with primary care physician within 1-2 weeks. Return immediately if symptoms recur or worsen.

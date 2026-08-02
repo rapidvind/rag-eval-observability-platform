@@ -1,0 +1,15 @@
+DISCHARGE SUMMARY
+Facility: Riverside Internal Medicine
+Admission/visit date: 2024-08-21
+Patient: Blake Hansen (ID: PT-1182), 32-year-old male
+Discharging physician: Dr. N. Bianchi
+
+Reason for visit: reduced range of motion, knee pain on exertion.
+
+Final diagnosis: Osteoarthritis.
+
+Hospital/clinic course: Patient was evaluated and treated for Osteoarthritis. Condition improved with treatment and patient was discharged in stable condition.
+
+Discharge medications: Naproxen 250mg twice daily.
+
+Follow-up instructions: Follow up with primary care physician within 1-2 weeks. Return immediately if symptoms recur or worsen.

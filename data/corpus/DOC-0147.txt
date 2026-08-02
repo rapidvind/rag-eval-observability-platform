@@ -1,0 +1,11 @@
+PATIENT VISIT NOTE
+Clinic: Meridian Medical Group
+Date: 2024-02-03
+Patient: Dakota Hansen (ID: PT-1147), 42-year-old male
+Attending physician: Dr. M. Haddad
+
+Chief complaint: dizziness, occasional chest tightness.
+
+Assessment: Patient presents with symptoms consistent with Hypertension. Physical exam findings are consistent with prior history. No acute distress noted at time of visit.
+
+Plan: Diagnosis of Hypertension confirmed/continued. Prescribed Amlodipine 5mg daily. Patient advised to follow up in 4-6 weeks and to seek urgent care if symptoms worsen.

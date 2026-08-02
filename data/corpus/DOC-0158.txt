@@ -1,0 +1,15 @@
+DISCHARGE SUMMARY
+Facility: Lakeview Community Health Center
+Admission/visit date: 2024-09-10
+Patient: Riley Johansson (ID: PT-1158), 60-year-old female
+Discharging physician: Dr. R. Chen
+
+Reason for visit: joint stiffness, knee pain on exertion.
+
+Final diagnosis: Osteoarthritis.
+
+Hospital/clinic course: Patient was evaluated and treated for Osteoarthritis. Condition improved with treatment and patient was discharged in stable condition.
+
+Discharge medications: Acetaminophen 650mg as needed.
+
+Follow-up instructions: Follow up with primary care physician within 1-2 weeks. Return immediately if symptoms recur or worsen.
