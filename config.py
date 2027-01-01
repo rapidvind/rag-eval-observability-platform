@@ -76,7 +76,7 @@ JUDGE_MAX_RETRIES = 3
 JUDGE_BACKOFF_BASE_SECONDS = 1.5
 
 # --------------------------------------------------------------------------
-# Eval thresholds (CI gate) — tuned against the synthetic corpus + qa_pairs.json
+# Eval thresholds (CI gate) - tuned against the synthetic corpus + qa_pairs.json
 # --------------------------------------------------------------------------
 MIN_PRECISION_AT_K = 0.5
 MIN_RECALL_AT_K = 0.6

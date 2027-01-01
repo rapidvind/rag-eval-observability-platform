@@ -1,16 +1,20 @@
 # RAG Eval & Observability Platform
 
-A self-contained, locally-runnable RAG assistant over a **synthetic** medical-report
-corpus, built to demonstrate three things employers screen for in AI Engineer
-roles: retrieval-augmented generation, automated retrieval/hallucination
-evaluation (CI-gated), and query-level observability.
+[![RAG Eval CI](https://github.com/rapidvind/rag-eval-observability-platform/actions/workflows/eval.yml/badge.svg)](https://github.com/rapidvind/rag-eval-observability-platform/actions/workflows/eval.yml)
 
-> **Why this project exists:** many "Stockholm AI Engineer" job postings ask
-> for hands-on experience with *production* LLM systems -- not just prompting,
-> but RAG pipelines with measurable retrieval quality, hallucination checks,
-> and telemetry/observability around cost and latency. This repo is a
-> deliberately small, fully runnable artifact that covers all three end to
-> end, so it can be demoed live in an interview in under five minutes.
+A self-contained, locally-runnable RAG assistant over a **synthetic** medical-report
+corpus, covering three parts of a production LLM system end to end:
+retrieval-augmented generation, automated retrieval/hallucination evaluation
+(CI-gated), and query-level observability.
+
+> **In short.** A RAG assistant that runs entirely on your own machine (local
+> embeddings, local Chroma, local Ollama LLM, no paid APIs), with the parts a
+> production LLM system needs beyond prompting: measured retrieval quality,
+> an LLM-as-judge hallucination check, and per-query logging of latency and
+> token cost. On a 45-question hand-labeled eval set it scores
+> **Precision@5 0.564, Recall@5 0.776 and hallucination score 0.778**, all
+> above their CI thresholds, and CI fails the build if retrieval quality
+> regresses.
 
 ## Architecture
 
